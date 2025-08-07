@@ -1,0 +1,266 @@
+{
+  "posts": [
+    {
+      "id": "101",
+      "user": {
+        "id": 1,
+        "username": "vignesh_dev",
+        "profilePic": "/src/assets/dp.jpg"
+      },
+      "image": "/src/assets/sunset.jpg",
+      "caption": "story vibes 🌇",
+      "likes": 120,
+      "comments": [
+        {
+          "id": 1,
+          "user": {
+            "id": 2,
+            "username": "techie_jane",
+            "profilePic": "/src/assets/dp1.jpg"
+          },
+          "text": "Awesome shot!"
+        },
+        {
+          "id": 2,
+          "user": {
+            "id": 1,
+            "username": "vignesh_dev",
+            "profilePic": "/src/assets/dp.jpg"
+          },
+          "text": "Thanks!"
+        }
+      ],
+      "createdAt": "2025-07-29T07:30:00Z"
+    },
+    {
+      "id": "102",
+      "user": {
+        "id": 2,
+        "username": "techie_jane",
+        "profilePic": "/src/assets/dp1.jpg"
+      },
+      "image": "/src/assets/coding_With_Coffee.jpg",
+      "caption": "Coding and coffee ☕💻",
+      "likes": 98,
+      "comments": [
+        {
+          "id": 3,
+          "user": {
+            "id": 1,
+            "username": "vignesh_dev",
+            "profilePic": "/src/assets/dp.jpg"
+          },
+          "text": "Perfect combo 🔥"
+        }
+      ],
+      "createdAt": "2025-07-28T16:00:00Z"
+    },
+    {
+      "id": "103",
+      "user": {
+        "id": 3,
+        "username": "design_guru",
+        "profilePic": "/src/assets/dp2.jpg"
+      },
+      "image": "/src/assets/Painting.jpg",
+      "caption": "Art is not what you see, but what you make others see 🎨",
+      "likes": 76,
+      "comments": [
+        {
+          "id": 4,
+          "user": {
+            "id": 2,
+            "username": "techie_jane",
+            "profilePic": "/src/assets/dp1.jpg"
+          },
+          "text": "Beautiful composition!"
+        }
+      ],
+      "createdAt": "2025-07-27T11:15:00Z"
+    },
+    {
+      "id": "104",
+      "user": {
+        "id": 4,
+        "username": "travel_buddy",
+        "profilePic": "/src/assets/dp3.jpg"
+      },
+      "image": "/src/assets/Mountain.jpg",
+      "caption": "Conquered the peaks ⛰️🔥",
+      "likes": 150,
+      "comments": [
+        {
+          "id": 5,
+          "user": {
+            "id": 1,
+            "username": "vignesh_dev",
+            "profilePic": "/src/assets/dp.jpg"
+          },
+          "text": "Woah! That looks amazing!"
+        },
+        {
+          "id": 6,
+          "user": {
+            "id": 3,
+            "username": "design_guru",
+            "profilePic": "/src/assets/dp2.jpg"
+          },
+          "text": "Nature at its best!"
+        }
+      ],
+      "createdAt": "2025-07-26T08:45:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "vignesh_developer",
+    "nickname": "Vignesh_Ravi",
+    "profilePic": "/src/assets/dp1.jpg"
+  },
+  "suggestion": [
+    {
+      "id": "1",
+      "username": "vignesh_dev",
+      "profilePic": "/src/assets/dp.jpg"
+    },
+    {
+      "id": "2",
+      "username": "techie_jane",
+      "profilePic": "/src/assets/dp1.jpg"
+    },
+    {
+      "id": "3",
+      "username": "design_guru",
+      "profilePic": "/src/assets/dp2.jpg"
+    },
+    {
+      "id": "4",
+      "username": "anu__xoxo",
+      "profilePic": "/src/assets/dp3.jpg"
+    },
+    {
+      "id": "5",
+      "username": "arav.flow",
+      "profilePic": "/src/assets/dp4.jpg"
+    },
+    {
+      "id": "6",
+      "username": "design_guru",
+      "profilePic": "/src/assets/dp5.jpg"
+    },
+    {
+      "id": "7",
+      "username": "the_real_raj",
+      "profilePic": "/src/assets/dp6.jpg"
+    },
+    {
+      "id": "8",
+      "username": "muthu_snapz",
+      "profilePic": "/src/assets/dp7.jpg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 1,
+        "username": "vignesh_dev",
+        "profilePic": "/src/assets/dp.jpg"
+      },
+      "image": "/src/assets/story1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 2,
+        "username": "techie_jane",
+        "profilePic": "/src/assets/dp1.jpg"
+      },
+      "image": "/src/assets/story2.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 3,
+        "username": "the_real_raj",
+        "profilePic": "/src/assets/dp2.jpg"
+      },
+      "image": "/src/assets/story3.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 4,
+        "username": "muthu_snapz",
+        "profilePic": "/src/assets/dp3.jpg"
+      },
+      "image": "/src/assets/story4.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 5,
+        "username": "deepz.motion",
+        "profilePic": "/src/assets/dp4.jpg"
+      },
+      "image": "/src/assets/story5.jpg"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 6,
+        "username": "megha.gram",
+        "profilePic": "/src/assets/dp5.jpg"
+      },
+      "image": "/src/assets/story6.jpg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 7,
+        "username": "arav.flow",
+        "profilePic": "/src/assets/dp6.jpg"
+      },
+      "image": "/src/assets/story7.jpg"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 8,
+        "username": "isha.pixel",
+        "profilePic": "/src/assets/dp7.jpg"
+      },
+      "image": "/src/assets/story8.jpg"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 9,
+        "username": "deepz.motion",
+        "profilePic": "/src/assets/dp8.jpg"
+      },
+      "image": "/src/assets/story9.jpg"
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 10,
+        "username": "anu__xoxo",
+        "profilePic": "/src/assets/dp7.jpg"
+      },
+      "image": "/src/assets/story8.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "vignesh_dev",
+      "profilePic": "/src/assets/dp.jpg"
+    },
+    {
+      "id": "2",
+      "username": "anu__xoxo",
+      "profilePic": "/src/assets/dp7.jpg"
+    }
+  ]
+}
